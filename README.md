@@ -1,18 +1,28 @@
 # Smart Home Device Manager
 
-A simple Python console program for managing smart classroom devices.
+A simple Python console program for managing smart classroom devices at a small tutoring centre.
 
-## Features
-
-- Add a device
-- Update its status
+## Main features
+- Add a new device with its room or location (default status: Offline)
+- Update a device's status
 - View all devices
-- Search by device name
+- Search by device name (ignores capitalisation)
+- Exit safely
 
-## Run
+## Main functions
+`display_menu()`, `find_device()`, `add_device()`, `update_device_status()`, `view_all_devices()`, `search_device()`, `main()`
 
-Open `smart_device_manager.py` in PyCharm and run the file.
+## Approved status values
+Online, Offline, Under Maintenance
 
-## Note
+## Requirements
+Any standard Python 3 version. No modules or installation needed.
 
-Device data is stored temporarily and is cleared when the program closes.
+## How to run
+Open `smart_device_manager.py` in PyCharm (or any Python 3 environment) and run the file.
+
+## Known limitation
+Device data is stored in memory only and is cleared when the program closes.
+
+## Possible future improvements
+Permanent file or database storage, delete-device option, device categories, alphabetical sorting, date and time records, graphical interface.
